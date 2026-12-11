@@ -520,7 +520,7 @@ class YY extends Robot // Странно, похоже, такое наслед�
 		header("Pragma: no-cache");
 	}
 
-	static public function GetHandle($object, View $view = null)
+	static public function GetHandle($object, ?View $view = null)
 	{
 		if (!$view) {
 			$view = self::$CURRENT_VIEW;
@@ -528,7 +528,7 @@ class YY extends Robot // Странно, похоже, такое наслед�
 		return $view ? $view->makeObjectHandle($object) : null;
 	}
 
-	static private function GetObjectByHandle($handle, View $view = null)
+	static private function GetObjectByHandle($handle, ?View $view = null)
 	{
 		if (!$view) {
 			$view = self::$CURRENT_VIEW;
